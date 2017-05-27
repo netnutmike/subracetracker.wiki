@@ -1,0 +1,56 @@
+## Description
+This table holds the details of each Team.
+
+## Field Descriptions
+### uid
+The unique record ID
+
+### RaceID
+This is a freeform field where whatever identification is used for each race can be entered.
+
+### TeamID
+The unique record id of the team.
+
+### StartTime
+This is the time when the sub crosses the start line.  
+
+### FinishTime
+This is the time when the sub crosses the finish line.
+
+### Time1
+This is an additional time field that can be used track additional timing related events.
+
+### Time2
+This is an additional time field that can be used track additional timing related events.
+
+### Time3
+This is an additional time field that can be used track additional timing related events.
+
+### Time4
+This is an additional time field that can be used track additional timing related events.
+
+### Status
+This is the status of the race.  This value will come from the lists table.  One status would be race complete, maybe race in progress, race not started, etc.  Depending on the workflow, races could be pre-entered and the status changed when it is time for the race.
+
+
+## Table Layout
+
+    +------------+-------------+------+-----+---------+----------------+
+    | Field      | Type        | Null | Key | Default | Extra          |
+    +------------+-------------+------+-----+---------+----------------+
+    | uid        | int(11)     | NO   | PRI | NULL    | auto_increment |
+    | RaceID     | varchar(25) | YES  |     | NULL    |                |
+    | TeamID     | int(11)     | YES  |     | NULL    |                |
+    | StartTime  | time        | YES  |     | NULL    |                |
+    | FinishTime | time        | YES  |     | NULL    |                |
+    | Time1      | time        | YES  |     | NULL    |                |
+    | Time2      | time        | YES  |     | NULL    |                |
+    | Time3      | time        | YES  |     | NULL    |                |
+    | Time4      | time        | YES  |     | NULL    |                |
+    | Status     | int(11)     | YES  |     | NULL    |                |
+    +------------+-------------+------+-----+---------+----------------+
+    10 rows in set (0.00 sec)
+
+## Creation Script
+
+    create table Races (uid int auto_increment, RaceID varchar(25), TeamID int, StartTime time, FinishTime time, Time1 time, Time2 time, Time3 time, Time4 time, Status int, primary key(uid));
