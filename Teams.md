@@ -14,6 +14,12 @@ This is the name of the school or organization that is represented by this team.
 ### SubName
 This is the name of the submarine.
 
+### Status
+This is the status of the team / Sub.  For sure there should be In the Water and Out of the Water, there could be many other possible statuses.  The list of statuses come from the list table so new statuses can be easily added.
+
+### Lane
+This is an integer that indicated which lane this sub is currently in.
+
 
 ## Table Layout
 
@@ -24,9 +30,11 @@ This is the name of the submarine.
     | TeamName   | varchar(50) | YES  |     | NULL    |                |
     | SchoolName | varchar(50) | YES  |     | NULL    |                |
     | SubName    | varchar(50) | YES  |     | NULL    |                |
+    | Status     | int(11)     | YES  |     | NULL    |                |
+    | Lane       | int(11)     | YES  |     | NULL    |                |
     +------------+-------------+------+-----+---------+----------------+
     4 rows in set (0.00 sec)
 
 ## Creation Script
 
-    create table Teams (uid int auto_increment, TeamName varchar(50), SchoolName varchar(50), SubName varchar(50), primary key(uid));
+    create table Teams (uid int auto_increment, TeamName varchar(50), SchoolName varchar(50), SubName varchar(50), Status int, Lane, int, primary key(uid));
