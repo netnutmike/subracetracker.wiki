@@ -20,9 +20,10 @@ The full name of the diver.
     | uid       | int(11)     | NO   | PRI | NULL    | auto_increment |
     | TeamID    | int(11)     | YES  |     | NULL    |                |
     | DiverName | varchar(50) | YES  |     | NULL    |                |
+    | Status    | int(11)     | YES  |     | NULL    |                |
     +-----------+-------------+------+-----+---------+----------------+
     3 rows in set (0.00 sec)
 
 ## Creation Script
 
-    create table Participants (uid int auto_increment, TeamID int, DiverName varchar(50), primary key(uid));
+    create table Participants (uid int auto_increment, TeamID int, DiverName varchar(50), Status int, primary key(uid));
