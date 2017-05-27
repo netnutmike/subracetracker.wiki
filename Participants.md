@@ -11,6 +11,9 @@ The unique record id of the team.
 ### DiverName
 The full name of the diver.
 
+### Status
+This is the status of the diver.  The status comes from the lists table.  For sure 2 of the statuses would be in the water and out of the water.  Other statuses could be injured, disqualified or whatever possible statuses there could be for a diver.
+
 
 ## Table Layout
 
