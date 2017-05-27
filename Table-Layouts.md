@@ -1,5 +1,11 @@
 # Tables
 
+[[ListItems]]
+- This table holds the values for all of the items in the various lists
+
+[[Lists]]
+- Table that hold the names of the lists in the list table
+
 [[Participants]]
 - Table of everyone involved.
 
