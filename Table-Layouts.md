@@ -1,8 +1,5 @@
 # Tables
 
-[[Teams]]
-- Table of Team Information.
-
 [[Participants]]
 - Table of everyone involved.
 
@@ -11,4 +8,8 @@
 
 [[Races]]
 - Tracking of each Race and the details.
+
+[[Teams]]
+- Table of Team Information.
+
 
