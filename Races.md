@@ -32,6 +32,12 @@ This is an additional time field that can be used track additional timing relate
 ### Status
 This is the status of the race.  This value will come from the lists table.  One status would be race complete, maybe race in progress, race not started, etc.  Depending on the workflow, races could be pre-entered and the status changed when it is time for the race.
 
+### Class
+This is for overriding the default class set in the team.  The class comes from the lists tables.  If this field is null or zero it is assumed that the default set for the team is the class that used.
+
+### Notes
+This is a freeform field that notes for the race/run can be entered into.
+
 
 ## Table Layout
 
@@ -48,9 +54,11 @@ This is the status of the race.  This value will come from the lists table.  One
     | Time3      | time        | YES  |     | NULL    |                |
     | Time4      | time        | YES  |     | NULL    |                |
     | Status     | int(11)     | YES  |     | NULL    |                |
+    | Class      | int(11)     | YES  |     | NULL    |                |
+    | Notes      | text        | YES  |     |         |                |
     +------------+-------------+------+-----+---------+----------------+
     10 rows in set (0.00 sec)
 
 ## Creation Script
 
-    create table Races (uid int auto_increment, RaceID varchar(25), TeamID int, StartTime time, FinishTime time, Time1 time, Time2 time, Time3 time, Time4 time, Status int, primary key(uid));
+    create table Races (uid int auto_increment, RaceID varchar(25), TeamID int, StartTime time, FinishTime time, Time1 time, Time2 time, Time3 time, Time4 time, Status int, Class int, Notes text, primary key(uid));
