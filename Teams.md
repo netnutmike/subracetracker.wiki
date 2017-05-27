@@ -20,6 +20,12 @@ This is the status of the team / Sub.  For sure there should be In the Water and
 ### Lane
 This is an integer that indicated which lane this sub is currently in.
 
+### Class
+This is a value from the lists table that indicated the class or design category for the sub.
+
+### Notes
+Free form field for notes for the team.
+
 
 ## Table Layout
 
@@ -32,9 +38,11 @@ This is an integer that indicated which lane this sub is currently in.
     | SubName    | varchar(50) | YES  |     | NULL    |                |
     | Status     | int(11)     | YES  |     | NULL    |                |
     | Lane       | int(11)     | YES  |     | NULL    |                |
+    | Class      | int(11)     | YES  |     | NULL    |                |
+    | Notes      | text        | YES  |     | NULL    |                |
     +------------+-------------+------+-----+---------+----------------+
     4 rows in set (0.00 sec)
 
 ## Creation Script
 
-    create table Teams (uid int auto_increment, TeamName varchar(50), SchoolName varchar(50), SubName varchar(50), Status int, Lane, int, primary key(uid));
+    create table Teams (uid int auto_increment, TeamName varchar(50), SchoolName varchar(50), SubName varchar(50), Status int, Lane, int, Class int, Notes text, primary key(uid));
