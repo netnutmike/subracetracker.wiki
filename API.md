@@ -16,6 +16,10 @@ As mentioned above, there is no authentication for pulling data.  The data is de
 
 Below is the list of current datasets with links to more information about each dataset.
 
+[[lists dataset]]
+
+[[listData dataset]]
+
 [[participants dataset]]
 
 [[participantActivity dataset]]
@@ -39,6 +43,10 @@ There are currently 5 actions that can be performed on data in the database.  Th
 Like the getjson routine, you provide a dataset name and an action.  You post both dataset and action with the rest of the data that is needed to perform the action.  For example, if you wanted to delete a team record, you would send the uid of the team you want to delete, the dataset of teams, an action of delete and the current authentication string in a POST to /data/actions.php.
 
 Below we will have each dataset that can be manipulated via the actions, that link will take you to more information about what actions are available for that dataset and the additional information that is needed in the post to perform the action.
+
+[[lists actions]]
+
+[[listData actions]]
 
 [[participants actions]]
 
