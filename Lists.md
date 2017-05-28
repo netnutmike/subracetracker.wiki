@@ -30,3 +30,18 @@ This select the sort order of the list based on the SortBy.  0 which is default 
 ## Creation Script
 
     create table Lists (uid int auto_increment, ListName varchar(25), SortBy int, Sortorder int, primary key(uid));
+
+
+## Latest Dataset
+
+    +-----+--------------------+--------+-----------+
+    | uid | ListName           | SortBy | Sortorder |
+    +-----+--------------------+--------+-----------+
+    |   1 | Team Status        |      1 |         1 |
+    |   2 | Participant Status |      1 |         1 |
+    |   3 | Race Status        |      1 |         1 |
+    |   4 | History Action     |      1 |         1 |
+    |   5 | Race Class         |      1 |         1 |
+    |   6 | Team Class         |      1 |         1 |
+    +-----+--------------------+--------+-----------+
+    6 rows in set (0.00 sec)
