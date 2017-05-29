@@ -9,7 +9,7 @@
 [[Participants]]
 - Table of everyone involved.
 
-[[ParticipantsHistory]]
+[[ParticipantHistory]]
 - Holds the activity of each of the participants
 
 [[Races]]
