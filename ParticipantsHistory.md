@@ -28,9 +28,10 @@ This is a calculated time when a diver leaves the water, the time they went in w
     | ParticipantID | int(11) | YES  |     | NULL    |                |
     | Action        | int(11) | YES  |     | NULL    |                |
     | TrackedTime   | time    | YES  |     | NULL    |                |
+    | Timestamp     | datetime| YES  |     | NULL    |                |
     +---------------+---------+------+-----+---------+----------------+
     5 rows in set (0.00 sec)
 
 ## Creation Script
 
-    create table ParticipantHistory (uid int auto_increment, TeamID int, ParticipantID int, Action int, TrackedTime time, primary key(uid));
+    create table ParticipantHistory (uid int auto_increment, TeamID int, ParticipantID int, Action int, TrackedTime time, Timestamp datetime, primary key(uid));
