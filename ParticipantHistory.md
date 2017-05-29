@@ -20,6 +20,9 @@ This is a calculated time when a diver leaves the water, the time they went in w
 ### Timestamp
 The data and time the entry was recorded.
 
+### RaceID
+If the action is associated with a race, this is the raceID of the race.
+
 
 ## Table Layout
 
@@ -32,9 +35,10 @@ The data and time the entry was recorded.
     | Action        | int(11) | YES  |     | NULL    |                |
     | TrackedTime   | time    | YES  |     | NULL    |                |
     | Timestamp     | datetime| YES  |     | NULL    |                |
+    | RaceID        | int(11) | YES  |     | NULL    |                |
     +---------------+---------+------+-----+---------+----------------+
-    5 rows in set (0.00 sec)
+    7 rows in set (0.00 sec)
 
 ## Creation Script
 
-    create table ParticipantHistory (uid int auto_increment, TeamID int, ParticipantID int, Action int, TrackedTime time, Timestamp datetime, primary key(uid));
+    create table ParticipantHistory (uid int auto_increment, TeamID int, ParticipantID int, Action int, TrackedTime time, Timestamp datetime, RaceID int, primary key(uid));
