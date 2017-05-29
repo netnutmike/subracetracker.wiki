@@ -38,6 +38,9 @@ This is for overriding the default class set in the team.  The class comes from 
 ### Notes
 This is a freeform field that notes for the race/run can be entered into.
 
+### RaceDate
+The date that this race was run.
+
 
 ## Table Layout
 
@@ -56,9 +59,10 @@ This is a freeform field that notes for the race/run can be entered into.
     | Status     | int(11)     | YES  |     | NULL    |                |
     | Class      | int(11)     | YES  |     | NULL    |                |
     | Notes      | text        | YES  |     |         |                |
+    | RaceDate   | date        | YES  |     |         |                |
     +------------+-------------+------+-----+---------+----------------+
     10 rows in set (0.00 sec)
 
 ## Creation Script
 
-    create table Races (uid int auto_increment, RaceID varchar(25), TeamID int, StartTime time, FinishTime time, Time1 time, Time2 time, Time3 time, Time4 time, Status int, Class int, Notes text, primary key(uid));
+    create table Races (uid int auto_increment, RaceID varchar(25), TeamID int, StartTime time, FinishTime time, Time1 time, Time2 time, Time3 time, Time4 time, Status int, Class int, Notes text, RaceDate date, primary key(uid));
