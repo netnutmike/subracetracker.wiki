@@ -5,6 +5,9 @@ This table holds the details of each Team.
 ### uid
 The unique record ID
 
+### DiverID
+This is the ID # assigned to this diver.
+
 ### TeamID
 The unique record id of the team.
 
@@ -21,6 +24,7 @@ This is the status of the diver.  The status comes from the lists table.  For su
     | Field     | Type        | Null | Key | Default | Extra          |
     +-----------+-------------+------+-----+---------+----------------+
     | uid       | int(11)     | NO   | PRI | NULL    | auto_increment |
+    | DiverID   | int(11)     | YES  |     | NULL    |                |
     | TeamID    | int(11)     | YES  |     | NULL    |                |
     | DiverName | varchar(50) | YES  |     | NULL    |                |
     | Status    | int(11)     | YES  |     | NULL    |                |
@@ -29,4 +33,4 @@ This is the status of the diver.  The status comes from the lists table.  For su
 
 ## Creation Script
 
-    create table Participants (uid int auto_increment, TeamID int, DiverName varchar(50), Status int, primary key(uid));
+    create table Participants (uid int auto_increment, DiverID int, TeamID int, DiverName varchar(50), Status int, primary key(uid));
