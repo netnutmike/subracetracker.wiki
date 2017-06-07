@@ -14,7 +14,7 @@ The display value for this list item.
 ### IntValue
 The integer value associated with this list item (if any).
 
-### CharValue
+### CharVal
 The char value associated with this list item (if any).
 
 ### Status
