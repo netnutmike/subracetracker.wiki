@@ -6,6 +6,9 @@
 [[Lists]]
 - Table that hold the names of the lists in the list table
 
+[[Options]]
+- Tables holds the options for calculating speed, etc.
+
 [[Participants]]
 - Table of everyone involved.
 
