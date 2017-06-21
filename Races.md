@@ -46,27 +46,29 @@ The date that this race was run.
 
     +------------+---------+------+-----+---------+----------------+
     | Field      | Type    | Null | Key | Default | Extra          |
-    +------------+---------+------+-----+---------+----------------+
-    | uid        | int(11) | NO   | PRI | NULL    | auto_increment |
-    | TeamID     | int(11) | YES  |     | NULL    |                |
-    | StartTime  | time    | YES  |     | NULL    |                |
-    | FinishTime | time    | YES  |     | NULL    |                |
-    | Time1      | time    | YES  |     | NULL    |                |
-    | Time2      | time    | YES  |     | NULL    |                |
-    | Time3      | time    | YES  |     | NULL    |                |
-    | Time4      | time    | YES  |     | NULL    |                |
-    | Status     | int(11) | YES  |     | NULL    |                |
-    | Class      | int(11) | YES  |     | NULL    |                |
-    | Notes      | text    | YES  |     | NULL    |                |
-    | RaceDate   | date    | YES  |     | NULL    |                |
-    | RaceID     | int(11) | YES  |     | NULL    |                |
-    | Speed1     | float   | YES  |     | NULL    |                |
-    | Speed2     | float   | YES  |     | NULL    |                |
-    | Speed3     | float   | YES  |     | NULL    |                |
-    | Speed4     | float   | YES  |     | NULL    |                |
-    | TotalSpeed | float   | YES  |     | NULL    |                |
-    +------------+---------+------+-----+---------+----------------+
+    +-------------+---------+------+-----+---------+----------------+
+    | uid         | int(11) | NO   | PRI | NULL    | auto_increment |
+    | TeamID      | int(11) | YES  |     | NULL    |                |
+    | StartTime   | time    | YES  |     | NULL    |                |
+    | FinishTime  | time    | YES  |     | NULL    |                |
+    | Time1       | time    | YES  |     | NULL    |                |
+    | Time2       | time    | YES  |     | NULL    |                |
+    | Time3       | time    | YES  |     | NULL    |                |
+    | Time4       | time    | YES  |     | NULL    |                |
+    | Status      | int(11) | YES  |     | NULL    |                |
+    | Class       | int(11) | YES  |     | NULL    |                |
+    | Notes       | text    | YES  |     | NULL    |                |
+    | RaceDate    | date    | YES  |     | NULL    |                |
+    | RaceID      | int(11) | YES  |     | NULL    |                |
+    | Speed1      | float   | YES  |     | NULL    |                |
+    | Speed2      | float   | YES  |     | NULL    |                |
+    | Speed3      | float   | YES  |     | NULL    |                |
+    | Speed4      | float   | YES  |     | NULL    |                |
+    | TotalSpeed  | float   | YES  |     | NULL    |                |
+    | BestSpeed   | float   | YES  |     | NULL    |                |
+    | LowestSpeed | float   | YES  |     | NULL    |                |
+    +-------------+---------+------+-----+---------+----------------+
 
 ## Creation Script
 
-    create table Races (uid int auto_increment, RaceID int, TeamID int, StartTime time, FinishTime time, Time1 time, Time2 time, Time3 time, Time4 time, Status int, Class int, Notes text, RaceDate date, Speed1 float, Speed2 float, Speed3 float, Speed4 Float, TotalSpeed float, primary key(uid));
+    create table Races (uid int auto_increment, RaceID int, TeamID int, StartTime time, FinishTime time, Time1 time, Time2 time, Time3 time, Time4 time, Status int, Class int, Notes text, RaceDate date, Speed1 float, Speed2 float, Speed3 float, Speed4 Float, TotalSpeed float, BestSpeed float, LowestSpeed float, primary key(uid));
