@@ -40,9 +40,11 @@ Free form field for notes for the team.
     | Lane       | int(11)     | YES  |     | NULL    |                |
     | Class      | int(11)     | YES  |     | NULL    |                |
     | Notes      | text        | YES  |     | NULL    |                |
+    | BestSpeed  | float       | YES  |     | NULL    |                |
+    | BestRunID  | int         | YES  |     | NULL    |                |
     +------------+-------------+------+-----+---------+----------------+
     4 rows in set (0.00 sec)
 
 ## Creation Script
 
-    create table Teams (uid int auto_increment, TeamName varchar(50), SchoolName varchar(50), SubName varchar(50), Status int, Lane, int, Class int, Notes text, primary key(uid));
+    create table Teams (uid int auto_increment, TeamName varchar(50), SchoolName varchar(50), SubName varchar(50), Status int, Lane, int, Class int, Notes text, BestSpeed float, BestRunID int, primary key(uid));
