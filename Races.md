@@ -67,8 +67,9 @@ The date that this race was run.
     | TotalSpeed  | float       | YES  |     | NULL    |                |
     | BestSpeed   | float       | YES  |     | NULL    |                |
     | LowestSpeed | float       | YES  |     | NULL    |                |
+    | RaceHour    | int         | YES  |     | NULL    |                |
     +-------------+-------------+------+-----+---------+----------------+
 
 ## Creation Script
 
-    create table Races (uid int auto_increment, RaceID int, TeamID int, StartTime varchar(15), FinishTime varchar(15), Time1 varchar(15), Time2 varchar(15), Time3 varchar(15), Time4 varchar(15), Status int, Class int, Notes text, RaceDate date, Speed1 float, Speed2 float, Speed3 float, Speed4 Float, TotalSpeed float, BestSpeed float, LowestSpeed float, primary key(uid));
+    create table Races (uid int auto_increment, RaceID int, TeamID int, StartTime varchar(15), FinishTime varchar(15), Time1 varchar(15), Time2 varchar(15), Time3 varchar(15), Time4 varchar(15), Status int, Class int, Notes text, RaceDate date, Speed1 float, Speed2 float, Speed3 float, Speed4 Float, TotalSpeed float, BestSpeed float, LowestSpeed float, RaceHour int, primary key(uid));
