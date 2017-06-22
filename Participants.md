@@ -20,17 +20,19 @@ This is the status of the diver.  The status comes from the lists table.  For su
 
 ## Table Layout
 
-    +-----------+-------------+------+-----+---------+----------------+
-    | Field     | Type        | Null | Key | Default | Extra          |
-    +-----------+-------------+------+-----+---------+----------------+
-    | uid       | int(11)     | NO   | PRI | NULL    | auto_increment |
-    | DiverID   | int(11)     | YES  |     | NULL    |                |
-    | TeamID    | int(11)     | YES  |     | NULL    |                |
-    | DiverName | varchar(50) | YES  |     | NULL    |                |
-    | Status    | int(11)     | YES  |     | NULL    |                |
-    +-----------+-------------+------+-----+---------+----------------+
-    3 rows in set (0.00 sec)
+    +------------------+-------------+------+-----+---------+----------------+
+    | Field            | Type        | Null | Key | Default | Extra          |
+    +------------------+-------------+------+-----+---------+----------------+
+    | uid              | int(11)     | NO   | PRI | NULL    | auto_increment |
+    | TeamID           | int(11)     | YES  |     | NULL    |                |
+    | DiverName        | varchar(50) | YES  |     | NULL    |                |
+    | Status           | int(11)     | YES  |     | NULL    |                |
+    | DiverID          | int(11)     | YES  |     | NULL    |                |
+    | RegistrationType | int(11)     | YES  |     | NULL    |                |
+    | Color            | int(11)     | YES  |     | NULL    |                |
+    +------------------+-------------+------+-----+---------+----------------+
+    7 rows in set (0.00 sec)
 
 ## Creation Script
 
-    create table Participants (uid int auto_increment, DiverID int, TeamID int, DiverName varchar(50), Status int, primary key(uid));
+    create table Participants (uid int auto_increment, DiverID int, TeamID int, DiverName varchar(50), Status int, RegistrationType int, Color int, primary key(uid));
