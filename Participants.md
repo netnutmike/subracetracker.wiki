@@ -30,9 +30,10 @@ This is the status of the diver.  The status comes from the lists table.  For su
     | DiverID          | int(11)     | YES  |     | NULL    |                |
     | RegistrationType | int(11)     | YES  |     | NULL    |                |
     | Color            | int(11)     | YES  |     | NULL    |                |
+    | Title            | varchar(15) | YE   |     | NULL    |                |
     +------------------+-------------+------+-----+---------+----------------+
-    7 rows in set (0.00 sec)
+    8 rows in set (0.00 sec)
 
 ## Creation Script
 
-    create table Participants (uid int auto_increment, DiverID int, TeamID int, DiverName varchar(50), Status int, RegistrationType int, Color int, primary key(uid));
+    create table Participants (uid int auto_increment, DiverID int, TeamID int, DiverName varchar(50), Status int, RegistrationType int, Color int, Title varchar(15), primary key(uid));
